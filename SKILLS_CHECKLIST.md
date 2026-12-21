@@ -1,7 +1,8 @@
 # Skills Checklist: NZ Course Template
 
-Use this to find out where you are, and to see what "done" looks like. Tick a box only when you can do it
-**without AI or looking it up**: you can't review work you couldn't have done yourself.
+Use this to find out where you are, and to see what "done" looks like. **Take a level's test first. If you
+pass, skip that level's list.** Do the reasoning without AI, because you can't review work you
+couldn't have done yourself. Looking up exact values (register bits, limits, syntax) in a datasheet or manual is fine.
 
 Each level has a **test**. Pass the test and you're at that level.
 
